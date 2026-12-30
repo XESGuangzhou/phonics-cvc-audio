@@ -1,0 +1,81 @@
+{
+  "product": "15天CVC自然拼读训练营",
+  "generatedAt": "2026-12-30T01:26:19Z",
+  "days": {
+    "day01": {
+      "1": "audio/day01-1.m4a",
+      "2": "audio/day01-2.m4a",
+      "3": null
+    },
+    "day02": {
+      "1": "audio/day02-1.m4a",
+      "2": "audio/day02-2.m4a",
+      "3": null
+    },
+    "day03": {
+      "1": "audio/day03-1.m4a",
+      "2": "audio/day03-2.m4a",
+      "3": null
+    },
+    "day04": {
+      "1": "audio/day04-1.m4a",
+      "2": "audio/day04-2.m4a",
+      "3": null
+    },
+    "day05": {
+      "1": "audio/day05-1.m4a",
+      "2": "audio/day05-2.m4a",
+      "3": null
+    },
+    "day06": {
+      "1": "audio/day06-1.m4a",
+      "2": "audio/day06-2.m4a",
+      "3": null
+    },
+    "day07": {
+      "1": "audio/day07-1.m4a",
+      "2": "audio/day07-2.m4a",
+      "3": null
+    },
+    "day08": {
+      "1": "audio/day08-1.m4a",
+      "2": "audio/day08-2.m4a",
+      "3": null
+    },
+    "day09": {
+      "1": "audio/day09-1.m4a",
+      "2": "audio/day09-2.m4a",
+      "3": null
+    },
+    "day10": {
+      "1": "audio/day10-1.m4a",
+      "2": "audio/day10-2.m4a",
+      "3": null
+    },
+    "day11": {
+      "1": "audio/day11-1.m4a",
+      "2": "audio/day11-2.m4a",
+      "3": null
+    },
+    "day12": {
+      "1": "audio/day12-1.m4a",
+      "2": "audio/day12-2.m4a",
+      "3": null
+    },
+    "day13": {
+      "1": "audio/day13-1.m4a",
+      "2": "audio/day13-2.m4a",
+      "3": null
+    },
+    "day14": {
+      "1": "audio/day14-1.m4a",
+      "2": "audio/day14-2.m4a",
+      "3": null
+    },
+    "day15": {
+      "1": "audio/day15-1.m4a",
+      "2": "audio/day15-2.m4a",
+      "3": null
+    }
+  }
+}
